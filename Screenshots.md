@@ -6,3 +6,6 @@
 
 # Control Flow
 ![](http://i.imgur.com/aWfEhvq.png)
+
+# Using External Libraries
+![](http://i.imgur.com/BXLHSE3.png)

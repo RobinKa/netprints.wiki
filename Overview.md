@@ -10,7 +10,7 @@ Execution flows from output execution pins to input execution pins which can be 
 Data such as the return values of methods can be passed by connecting data pins. Every pin has an associated data type. Only pins with compatible types can be connected together, for example if one type is derived from another or if an implicit conversion exists. Types can also be explicitly converted with the `Explicit Cast` node.
 
 ### Type pins
-Type pins are a way to specify types for different nodes. For example the `Explicit Cast` node has a type input that specifies the type it will cast its input to. Type nodes output a selected type and can also take types as input if they have unbound generic arguments. Another important use for type pins is to specify the input types and return types of methods. Finally the entry node can also
+Type pins are a way to specify types for different nodes. For example the `Explicit Cast` node has a type input that specifies the type it will cast its input to. Type nodes output a selected type and can also take types as input if they have unbound generic arguments. Another important use for type pins is to specify the input types and return types of methods as well as their generic type arguments.
 
 ## Misc
 ### Pure nodes

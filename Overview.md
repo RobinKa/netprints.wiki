@@ -1,5 +1,5 @@
 ## Description
-NetPrints is a visual programming language which can both use and output any .NET library and C# source code. Just like in C# a NetPrints project consists of classes. Classes contain methods, attributes and the properties of the class itself such as its visibility and the class it is derived from. Every method is represented by a graph that has a start (the `Entry` node) and an end (the `Return` node). The nodes have input and output pins which can be dragged onto the grid to see suggestions for what can be done with them.
+NetPrints is a visual programming language which can both use and output any .NET library and C# source code. Just like in C# a NetPrints project consists of classes. Classes contain methods, attributes and the properties of the class itself such as its visibility and the class it is derived from. Every method is represented by a graph that has a start (the `Entry` node) and an end (the `Return` node). The nodes have input and output pins which can be dragged onto the grid to see suggestions for what can be done with them or connected with each other.
 
 ## Pin types
 Each node has input and output pins with different types which have different purposes.

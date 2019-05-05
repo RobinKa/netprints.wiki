@@ -5,3 +5,6 @@ Is is possible to output executables by selecting `Executable` as the output typ
 
 ## Integrating NetPrints as a scripting / modding tool for your existing application
 There are multiple ways of integrating NetPrints into your application. One way is making it output C# source code and integrating this generated source code into your existing C# project. Make sure to target the same standard library as your main project. You will also want to add your existing C# source code as a reference for reflection information. If you don't do this it will likely not be an issue but you might get suggestions for things not implemented in your project's referenced libraries. This has the advantage that you can debug the generated code like any other C# code. Another way is to output a shared library (ie. `.dll` file) which can be referenced by your existing projects.
+
+## Using NetPrints within C# projects
+Using the [Visual Studio extension](https://marketplace.visualstudio.com/items?itemName=NawTora.NetPrints) NetPrints classes can be added directly to C# projects and edited from within them. All references from the project are referenced for the NetPrints class and any C# source code is detected and available for use.
